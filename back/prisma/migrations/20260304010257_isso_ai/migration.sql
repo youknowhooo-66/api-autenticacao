@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "usuario" ADD COLUMN     "ativo" INTEGER NOT NULL DEFAULT 1,
+ADD COLUMN     "tipo_usuario" INTEGER NOT NULL DEFAULT 1;
